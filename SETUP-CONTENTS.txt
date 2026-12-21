@@ -1,0 +1,4 @@
+Website: index.html + manifest.webmanifest + sw.js + icons/
+Android source: android-project/
+APK workflow: .github/workflows/build-srk-apk.yml
+Instructions: README-HI.txt
