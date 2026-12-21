@@ -1,0 +1,6 @@
+Android Project Logo Update
+- Existing project source and build workflow retained.
+- Launcher icons replaced with the supplied circular SRK Payroll logo in all mipmap densities.
+- High-resolution logo source included at app/src/main/assets/srk-payroll-3d-logo.png.
+Build APK using the included GitHub Actions workflow or Android Studio/Gradle.
+This ZIP is the Android project source, not a prebuilt APK binary.
