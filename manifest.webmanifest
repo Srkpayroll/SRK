@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Sunil Ramesh Kanasiya Payroll Management System",
-  "short_name": "SRK Payroll",
-  "description": "SRK Payroll Management System",
+  "name": "SRK One — All-in-One Management System",
+  "short_name": "SRK One",
+  "description": "All-in-One Employee, Payroll, Personal Data and Registers Management",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,7 +11,7 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#f4f7fb",
+  "background_color": "#f3f6fa",
   "theme_color": "#17365d",
   "launch_handler": {
     "client_mode": [
