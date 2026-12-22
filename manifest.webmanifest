@@ -6,13 +6,19 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f3f6fa",
-  "theme_color": "#0b3d75",
-  "categories": [
-    "business",
-    "productivity"
+  "display_override": [
+    "standalone",
+    "minimal-ui"
   ],
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#17365d",
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
   "icons": [
     {
       "src": "./icons/srk-192.png",
@@ -27,7 +33,7 @@
       "purpose": "any"
     },
     {
-      "src": "./icons/srk-512-maskable.png",
+      "src": "./icons/srk-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
